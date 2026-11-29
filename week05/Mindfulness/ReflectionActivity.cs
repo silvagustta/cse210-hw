@@ -40,11 +40,16 @@ public class ReflectionActivity : Activity
         List<string> availableQuestions = new List<string>(_questions);
         int elapsedTime = 0;
 
-        while (elapsedTime < _duration && availableQuestions.Count > 0)
+        while (elapsedTime < _duration)
         {
+            if (availableQuestions.Count == 0)
+            {
+                availableQuestions = new List<string>(_questions);
+            }
+
             int questionIndex = random.Next(availableQuestions.Count);
             string question = availableQuestions[questionIndex];
-            
+
             Console.WriteLine(question);
 
             availableQuestions.RemoveAt(questionIndex);
