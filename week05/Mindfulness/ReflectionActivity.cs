@@ -33,11 +33,21 @@ public class ReflectionActivity : Activity
         Console.WriteLine("Consider the following prompt:");
 
         Random random = new Random();
-
         int index = random.Next(_prompts.Count);
-
         string prompt = _prompts[index];
-
         Console.WriteLine(prompt);
+
+        List<string> availableQuestions = new List<string>(_question);
+
+        while (availableQuestions.Count > 0)
+        {
+            int questionIndex = random.Next(availableQuestions.Count);
+            string question = availableQuestions[questionIndex];
+            
+            Console.WriteLine(question);
+
+            availableQuestions.RemoveAt(questionIndex);
+            Thread.Sleep(5000);
+        }
     }
 }
