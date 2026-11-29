@@ -1,0 +1,25 @@
+using System.Threading;
+
+public class ReflectionActivity : Activity
+{
+    private List<string> _prompts = new List<string>
+    {
+        "Think of a time when you stood up for someone else.",
+        "Think of a time when you did something truly selfless.",
+        "Think of a time when you helped someone in need.",
+        "Think of a time when you overcame a difficult challenge."
+    };
+
+    public ReflectionActivity(string name, string description, int duration)
+        : base(name, description, duration)
+    {
+    }
+
+    public void RunActivity()
+    {
+        Console.WriteLine("Get ready...");
+        Thread.Sleep(3000);
+
+        Console.WriteLine("Consider the following prompt:");
+    }
+}
