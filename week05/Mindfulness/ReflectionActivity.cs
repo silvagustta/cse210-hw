@@ -11,6 +11,15 @@ public class ReflectionActivity : Activity
         "Think of a time when you overcame a difficult challenge."
     };
 
+    private List<string> _question = new List<string>
+    {
+        "Why was this experience meaningful to you?",
+        "How did you feel when it was complete?",
+        "What did you learn from this experience?",
+        "How can you use this experience in the future?",
+        "What made this experience special?"
+    };
+
     public ReflectionActivity(string name, string description, int duration)
         : base(name, description, duration)
     {
