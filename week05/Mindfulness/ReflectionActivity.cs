@@ -23,7 +23,7 @@ public class ReflectionActivity : Activity
 
         Console.WriteLine("Consider the following prompt:");
 
-        random random = new random();
+        Random random = new Random();
 
         int index = random.Next(_prompts.Count);
 
