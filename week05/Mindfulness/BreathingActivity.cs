@@ -13,5 +13,9 @@ public class BreathingActivity : Activity
 
         Thread.Sleep(3000);
         Console.WriteLine("Breathe in...");
+        ShowCountDown(5);
+
+        Console.WriteLine("Breathe out...");
+        ShowCountDown(5);
     }
 }

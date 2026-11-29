@@ -13,7 +13,7 @@ public class Activity
 
     protected void ShowCountDown(int seconds)
     {
-        for (int i = seconds; i > 0; i--);
+        for (int i = seconds; i > 0; i--)
         {
             Console.WriteLine(i);
             Thread.Sleep(1000);
