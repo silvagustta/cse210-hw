@@ -22,5 +22,13 @@ public class ReflectionActivity : Activity
         Thread.Sleep(3000);
 
         Console.WriteLine("Consider the following prompt:");
+
+        random random = new random();
+
+        int index = random.Next(_prompts.Count);
+
+        string prompt = _prompts[index];
+
+        Console.WriteLine(prompt);
     }
 }
