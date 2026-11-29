@@ -12,10 +12,20 @@ public class BreathingActivity : Activity
         Console.WriteLine("Get ready...");
 
         Thread.Sleep(3000);
-        Console.WriteLine("Breathe in...");
-        ShowCountDown(5);
 
-        Console.WriteLine("Breathe out...");
-        ShowCountDown(5);
+        int elapsedTime = 0;
+
+        while (elapsedTime < _duration)
+        {
+            // breathe in
+            Console.WriteLine("Breathe in...");
+            ShowCountDown(5);
+
+            // breathe out
+            Console.WriteLine("Breathe out...");
+            ShowCountDown(5);
+
+            elapsedTime += 10;
+        }
     }
 }
