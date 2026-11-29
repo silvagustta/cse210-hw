@@ -11,7 +11,7 @@ public class ReflectionActivity : Activity
         "Think of a time when you overcame a difficult challenge."
     };
 
-    private List<string> _question = new List<string>
+    private List<string> _questions = new List<string>
     {
         "Why was this experience meaningful to you?",
         "How did you feel when it was complete?",
@@ -37,9 +37,10 @@ public class ReflectionActivity : Activity
         string prompt = _prompts[index];
         Console.WriteLine(prompt);
 
-        List<string> availableQuestions = new List<string>(_question);
+        List<string> availableQuestions = new List<string>(_questions);
+        int elapsedTime = 0;
 
-        while (availableQuestions.Count > 0)
+        while (elapsedTime < _duration && availableQuestions.Count > 0)
         {
             int questionIndex = random.Next(availableQuestions.Count);
             string question = availableQuestions[questionIndex];
@@ -48,6 +49,8 @@ public class ReflectionActivity : Activity
 
             availableQuestions.RemoveAt(questionIndex);
             Thread.Sleep(5000);
+
+            elapsedTime += 5;
         }
     }
 }
