@@ -22,23 +22,18 @@ class Program
             switch (choice)
             {
                 case "1":
-                    BreathingActivity breathing = new BreathingActivity(
-        "Breathing Activity",
-        "This activity will help you relax by guiding your breathing.",
-        0
-    );
-
-                    breathing.DisplayStartingMessage();
+                    Console.WriteLine("Starting Breathing Activity...");
 
                     Console.Write("How long, in seconds, would you like for your session? ");
                     int duration = int.Parse(Console.ReadLine());
 
-                    breathing = new BreathingActivity(
+                    BreathingActivity breathing = new BreathingActivity(
                         "Breathing Activity",
                         "This activity will help you relax by guiding your breathing.",
                         duration
                     );
 
+                    breathing.DisplayStartingMessage();
                     breathing.RunActivity();
                     breathing.DisplayEndingMessage();
 
@@ -47,10 +42,38 @@ class Program
 
                 case "2":
                     Console.WriteLine("Starting Reflection Activity...");
+
+                    Console.Write("How long, in seconds, would you like for your session? ");
+                    int duration = int.Parse(Console.ReadLine());
+
+                    ReflectionActivity reflection = new ReflectionActivity(
+                       "Reflection Activity",
+                       "This activity will help you reflect on times in your life when you have shown strength and resilience.",
+                       duration
+                   );
+
+                    reflection.DisplayStartingMessage();
+                    reflection.RunActivity();
+                    reflection.DisplayEndingMessage();
+
+                    Thread.Sleep(3000);
                     break;
 
                 case "3":
-                    Console.WriteLine("Starting Listing Activity...");
+                    Console.Write("How long, in seconds, would you like for your session? ");
+                    int duration = int.Parse(Console.ReadLine());
+
+                    ListingActivity listing = new ListingActivity(
+                        "Listing Activity",
+                        "This activity will help you reflect on the good things in your life by having you list as many things as you can in a certain area.",
+                        duration
+                    );
+
+                    listing.DisplayStartingMessage();
+                    listing.RunActivity();
+                    listing.DisplayEndingMessage();
+
+                    Thread.Sleep(3000);
                     break;
 
                 case "4":
@@ -58,6 +81,7 @@ class Program
 
                 default:
                     Console.WriteLine("Invalid option. Please try again.");
+                    Thread.Sleep(2000);
                     break;
             }
         }
