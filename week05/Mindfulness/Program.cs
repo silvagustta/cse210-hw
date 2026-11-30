@@ -22,67 +22,76 @@ class Program
             switch (choice)
             {
                 case "1":
-                    Console.WriteLine("Starting Breathing Activity...");
+                    {
+                        Console.WriteLine("Starting Breathing Activity...");
 
-                    Console.Write("How long, in seconds, would you like for your session? ");
-                    int duration = int.Parse(Console.ReadLine());
+                        Console.Write("How long, in seconds, would you like for your session? ");
+                        int duration = int.Parse(Console.ReadLine());
 
-                    BreathingActivity breathing = new BreathingActivity(
-                        "Breathing Activity",
-                        "This activity will help you relax by guiding your breathing.",
-                        duration
-                    );
+                        BreathingActivity breathing = new BreathingActivity(
+                            "Breathing Activity",
+                            "This activity will help you relax by guiding your breathing.",
+                            duration
+                        );
 
-                    breathing.DisplayStartingMessage();
-                    breathing.RunActivity();
-                    breathing.DisplayEndingMessage();
+                        breathing.DisplayStartingMessage();
+                        breathing.RunActivity();
+                        breathing.DisplayEndingMessage();
 
-                    Thread.Sleep(3000);
-                    break;
+                        Thread.Sleep(3000);
+                        break;
+                    }
 
                 case "2":
-                    Console.WriteLine("Starting Reflection Activity...");
+                    {
+                        Console.WriteLine("Starting Reflection Activity...");
 
-                    Console.Write("How long, in seconds, would you like for your session? ");
-                    int duration = int.Parse(Console.ReadLine());
+                        Console.Write("How long, in seconds, would you like for your session? ");
+                        int duration = int.Parse(Console.ReadLine());
 
-                    ReflectionActivity reflection = new ReflectionActivity(
-                       "Reflection Activity",
-                       "This activity will help you reflect on times in your life when you have shown strength and resilience.",
-                       duration
-                   );
+                        ReflectionActivity reflection = new ReflectionActivity(
+                           "Reflection Activity",
+                           "This activity will help you reflect on times in your life when you have shown strength and resilience.",
+                           duration
+                       );
 
-                    reflection.DisplayStartingMessage();
-                    reflection.RunActivity();
-                    reflection.DisplayEndingMessage();
+                        reflection.DisplayStartingMessage();
+                        reflection.RunActivity();
+                        reflection.DisplayEndingMessage();
 
-                    Thread.Sleep(3000);
-                    break;
+                        Thread.Sleep(3000);
+                        break;
+                    }
 
                 case "3":
-                    Console.Write("How long, in seconds, would you like for your session? ");
-                    int duration = int.Parse(Console.ReadLine());
+                    {
+                        Console.Write("How long, in seconds, would you like for your session? ");
+                        int duration = int.Parse(Console.ReadLine());
 
-                    ListingActivity listing = new ListingActivity(
-                        "Listing Activity",
-                        "This activity will help you reflect on the good things in your life by having you list as many things as you can in a certain area.",
-                        duration
-                    );
+                        ListeningActivity listing = new ListeningActivity(
+                            "Listing Activity",
+                            "This activity will help you reflect on the good things in your life by having you list as many things as you can in a certain area.",
+                            duration
+                        );
 
-                    listing.DisplayStartingMessage();
-                    listing.RunActivity();
-                    listing.DisplayEndingMessage();
+                        listing.DisplayStartingMessage();
+                        listing.RunActivity();
+                        listing.DisplayEndingMessage();
 
-                    Thread.Sleep(3000);
-                    break;
-
+                        Thread.Sleep(3000);
+                        break;
+                    }
                 case "4":
-                    return;
+                    {
+                        return;
+                    }
 
                 default:
-                    Console.WriteLine("Invalid option. Please try again.");
-                    Thread.Sleep(2000);
-                    break;
+                    {
+                        Console.WriteLine("Invalid option. Please try again.");
+                        Thread.Sleep(2000);
+                        break;
+                    }
             }
         }
     }
