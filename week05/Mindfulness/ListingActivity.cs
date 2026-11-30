@@ -29,9 +29,22 @@ public class ListeningActivity : Activity
 
         Console.WriteLine("Start listing your answer:");
 
-        int count = 0;
-        string answer = "";
 
-        string 
+        int count = 0;
+        DateTime startTime = DateTime.Now;
+
+        while ((DateTime.Now - startTime).TotalSeconds < _duration)
+        {
+            Console.Write("> ");
+            string answer = Console.ReadLine();
+
+            if (!string.IsNullOrWhiteSpace(answer))
+            {
+                count++;
+            }
+        }
+
+        Console.WriteLine($"You listed {count} items!");
+
     }
 }
