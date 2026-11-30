@@ -59,25 +59,5 @@ public class Activity
             }
         }
     }
-
-    protected void ShowSpinner(int seconds)
-    {
-        List<string> animation = new List<string>
-    {
-        "|", "/", "-", "\\"
-    };
-
-        DateTime startTime = DateTime.Now;
-
-        while ((DateTime.Now - startTime).TotalSeconds < seconds)
-        {
-            foreach (string item in animation)
-            {
-                Console.Write(item);
-                Thread.Sleep(250);
-                Console.Write("\b \b");
-            }
-        }
-    }
 }
 
