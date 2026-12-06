@@ -65,6 +65,12 @@ public class GoalManager
     {
         string[] lines = File.ReadAllLines(filename);
 
+        if (lines.Length == 0)
+        {
+            Console.WriteLine("The save file is empty.");
+            return;
+        }
+
         _score = int.Parse(lines[0]);
 
         _goals.Clear();
