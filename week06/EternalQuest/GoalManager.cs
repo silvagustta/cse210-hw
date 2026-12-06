@@ -128,8 +128,6 @@ public class GoalManager
 
                 _goals.Add(goal);
             }
-
-            
         }
     }
 }
