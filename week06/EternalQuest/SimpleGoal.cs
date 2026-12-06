@@ -30,6 +30,6 @@ public class SimpleGoal : Goal
 
     public override string GetStringRepresentation()
     {
-        return $"SimpleGoal: {ShortName}, {Description}";
+        return $"SimpleGoal:{ShortName},{Description},{Points},{_isComplete}";
     }
 }
