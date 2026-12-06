@@ -36,4 +36,6 @@ public class ChecklistGoal : Goal
     {
         return $"ChecklistGoal:{ShortName},{Description},{Points},{_amountCompleted},{_target},{_bonus}";
     }
+
+    public int Bonus => _bonus;
 }

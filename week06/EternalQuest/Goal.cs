@@ -9,12 +9,13 @@ public abstract class Goal
         _shortName = shortName;
         _description = description;
         _points = points;
+        
     }
 
     // Classes
     protected string ShortName => _shortName;
     protected string Description => _description;
-    protected int Points => _points;
+    public int Points => _points;
 
     public abstract bool IsComplete();
 
